@@ -3,6 +3,8 @@ QUESTION : Deploy a Full-Stack Application using Docker and Kubernetes (Minikube
 FENRIR PROJECT - COMPLETE RUNNING NOTES
 ======================================
 
+NOTE : THE URLS ARE NOT DEPLOYED ON ANY VM THESE ARE JUST LOCALLY DEPLOYED ON MY MACHINE AND TURNED OFF TOO.
+
 PROJECT PORTS AND DOCKER IMAGES
 -------------------------------
 
