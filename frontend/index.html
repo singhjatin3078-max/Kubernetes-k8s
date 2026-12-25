@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fenrir - Names Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">F</div>
+        <h2>Fenrir</h2>
+        <span class="tag">FULL STACK APP</span>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <p class="eyebrow">WELCOME TO FENRIR</p>
+
+            <h1>Names Dashboard</h1>
+
+            <p class="subtitle">
+                All your saved names in one place.
+                Data will be fetched from MongoDB through Flask.
+            </p>
+        </section>
+
+
+        <section class="dashboard">
+
+            <div class="card-header">
+                <div>
+                    <h2>Saved Names</h2>
+                    <p>Names stored in the database</p>
+                </div>
+
+                <button id="refreshBtn">Refresh</button>
+            </div>
+
+
+            <div class="status-box">
+                <span id="status">Connecting to backend...</span>
+            </div>
+
+
+            <div class="count-box">
+                <span>Total Names</span>
+                <strong id="count">0</strong>
+            </div>
+
+
+            <ul id="namesList"></ul>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        Fenrir Project | Flask + HTML + CSS
+    </footer>
+
+</body>
+</html>
